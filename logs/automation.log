@@ -1,0 +1,140 @@
+2026-02-06 12:12:07 INFO  PepperfryTestNG:55 - 
+
+
+****Driver setup successful, landing page screenshot captured.****
+2026-02-06 12:12:08 INFO  PepperfryTestNG:61 - ****Starting End-to-End Flow Test****
+2026-02-06 12:12:09 INFO  PepperfryTestNG:66 - ****Page title validated successfully: Buy Furniture & Home Decor Online – Up to 70% Off at Best Prices in India | Pepperfry****
+2026-02-06 12:12:11 INFO  PepperfryTestNG:70 - ****Product search completed.****
+2026-02-06 12:12:22 INFO  PepperfryTestNG:76 - ****Captured product prices: [4499, 4499, 4690, 5999, 4499, 4899, 4999, 5999]****
+2026-02-06 12:12:23 INFO  PepperfryTestNG:80 - ****Navigated to product details page.****
+2026-02-06 12:12:32 INFO  PepperfryTestNG:86 - ****Product added to cart and switched back to main window.****
+2026-02-06 12:12:36 INFO  PepperfryTestNG:99 - ****Gift card form filled and submitted.****
+2026-02-06 12:12:39 INFO  PepperfryTestNG:102 - ****Cart validated successfully.****
+2026-02-06 12:12:40 INFO  PepperfryTestNG:107 - ****Validating product prices list.****
+2026-02-06 12:12:40 INFO  PepperfryTestNG:121 - ****Product prices validated successfully: [4499, 4499, 4690, 5999, 4499, 4899, 4999, 5999]****
+2026-02-06 12:12:41 INFO  PepperfryTestNG:126 - ****Validating cart total price list.****
+2026-02-06 12:12:43 INFO  PepperfryTestNG:130 - ****Cart Item Prices + YouPay: [4499.0, 1000.0, 5499.0]****
+2026-02-06 12:12:43 INFO  PepperfryTestNG:138 - ****Cart total validated successfully.****
+2026-02-06 12:12:46 INFO  PepperfryTestNG:144 - ****Navigating to Contact Us page.****
+2026-02-06 12:12:49 INFO  PepperfryTestNG:148 - ****Contact Us page screenshot captured.****
+2026-02-06 12:12:51 INFO  PepperfryTestNG:154 - ****Footer details printed successfully.****
+2026-02-06 12:12:53 INFO  PepperfryTestNG:158 - ****Navigated to Find Store page.****
+2026-02-06 12:13:04 INFO  PepperfryTestNG:162 - ****Store search results screenshot captured.****
+2026-02-06 12:13:13 INFO  PepperfryTestNG:166 - ****Store details saved to Excel.****
+2026-02-06 12:13:14 INFO  PepperfryTestNG:171 - ****Validating store address list.****
+2026-02-06 12:13:17 INFO  PepperfryTestNG:193 - Address not from searched location: 1, Bolaram Rd, Lal Bahadur Colony, Trimulgherry, Secunderabad, Telangana 500015
+2026-02-06 12:13:26 INFO  PepperfryTestNG:209 - ****Driver closed successfully.****
+2026-02-06 12:16:26 INFO  PepperfryTestNG:55 - 
+
+
+****Driver setup successful, landing page screenshot captured.****
+2026-02-06 12:16:26 INFO  PepperfryTestNG:61 - ****Starting End-to-End Flow Test****
+2026-02-06 12:16:27 INFO  PepperfryTestNG:55 - 
+
+
+****Driver setup successful, landing page screenshot captured.****
+2026-02-06 12:16:27 INFO  PepperfryTestNG:61 - ****Starting End-to-End Flow Test****
+2026-02-06 12:16:29 INFO  PepperfryTestNG:66 - ****Page title validated successfully: Buy Furniture & Home Decor Online – Up to 70% Off at Best Prices in India | Pepperfry****
+2026-02-06 12:16:32 INFO  PepperfryTestNG:70 - ****Product search completed.****
+2026-02-06 12:16:36 INFO  PepperfryTestNG:66 - ****Page title validated successfully: Buy Furniture & Home Decor Online – Up to 70% Off at Best Prices in India | Pepperfry****
+2026-02-06 12:16:38 INFO  PepperfryTestNG:70 - ****Product search completed.****
+2026-02-06 12:16:47 INFO  PepperfryTestNG:76 - ****Captured product prices: [4499, 4499, 4690, 5999, 4499, 4899, 4999, 5999, 5199, 5499, 5499, 4999, 4299, 4938, 5690, 4294, 4938, 4809, 4294, 5690, 5650, 4999, 4999, 5999, 4290, 5849, 4299, 4999, 4199, 4419, 4999, 4099, 5849, 4499, 5599]****
+2026-02-06 12:16:49 INFO  PepperfryTestNG:80 - ****Navigated to product details page.****
+2026-02-06 12:16:52 INFO  PepperfryTestNG:76 - ****Captured product prices: [4499, 4690, 4899, 5499, 5849, 5999, 5499, 5199]****
+2026-02-06 12:16:54 INFO  PepperfryTestNG:80 - ****Navigated to product details page.****
+2026-02-06 12:17:00 INFO  PepperfryTestNG:86 - ****Product added to cart and switched back to main window.****
+2026-02-06 12:17:05 INFO  PepperfryTestNG:99 - ****Gift card form filled and submitted.****
+2026-02-06 12:17:07 INFO  PepperfryTestNG:86 - ****Product added to cart and switched back to main window.****
+2026-02-06 12:17:13 INFO  PepperfryTestNG:102 - ****Cart validated successfully.****
+2026-02-06 12:17:14 INFO  PepperfryTestNG:99 - ****Gift card form filled and submitted.****
+2026-02-06 12:17:15 INFO  PepperfryTestNG:107 - ****Validating product prices list.****
+2026-02-06 12:17:15 INFO  PepperfryTestNG:121 - ****Product prices validated successfully: [4499, 4499, 4690, 5999, 4499, 4899, 4999, 5999, 5199, 5499, 5499, 4999, 4299, 4938, 5690, 4294, 4938, 4809, 4294, 5690, 5650, 4999, 4999, 5999, 4290, 5849, 4299, 4999, 4199, 4419, 4999, 4099, 5849, 4499, 5599]****
+2026-02-06 12:17:15 INFO  PepperfryTestNG:126 - ****Validating cart total price list.****
+2026-02-06 12:17:17 INFO  PepperfryTestNG:130 - ****Cart Item Prices + YouPay: [4499.0, 1000.0, 5499.0]****
+2026-02-06 12:17:17 INFO  PepperfryTestNG:138 - ****Cart total validated successfully.****
+2026-02-06 12:17:20 INFO  PepperfryTestNG:144 - ****Navigating to Contact Us page.****
+2026-02-06 12:17:21 INFO  PepperfryTestNG:102 - ****Cart validated successfully.****
+2026-02-06 12:17:21 INFO  PepperfryTestNG:107 - ****Validating product prices list.****
+2026-02-06 12:17:21 INFO  PepperfryTestNG:121 - ****Product prices validated successfully: [4499, 4690, 4899, 5499, 5849, 5999, 5499, 5199]****
+2026-02-06 12:17:22 INFO  PepperfryTestNG:126 - ****Validating cart total price list.****
+2026-02-06 12:17:24 INFO  PepperfryTestNG:130 - ****Cart Item Prices + YouPay: [1000.0, 4690.0, 5690.0]****
+2026-02-06 12:17:24 INFO  PepperfryTestNG:138 - ****Cart total validated successfully.****
+2026-02-06 12:17:24 INFO  PepperfryTestNG:148 - ****Contact Us page screenshot captured.****
+2026-02-06 12:17:26 INFO  PepperfryTestNG:154 - ****Footer details printed successfully.****
+2026-02-06 12:17:32 INFO  PepperfryTestNG:158 - ****Navigated to Find Store page.****
+2026-02-06 12:17:33 INFO  PepperfryTestNG:144 - ****Navigating to Contact Us page.****
+2026-02-06 12:17:42 INFO  PepperfryTestNG:148 - ****Contact Us page screenshot captured.****
+2026-02-06 12:17:45 INFO  PepperfryTestNG:154 - ****Footer details printed successfully.****
+2026-02-06 12:17:45 INFO  PepperfryTestNG:162 - ****Store search results screenshot captured.****
+2026-02-06 12:17:52 INFO  PepperfryTestNG:158 - ****Navigated to Find Store page.****
+2026-02-06 12:17:58 INFO  PepperfryTestNG:166 - ****Store details saved to Excel.****
+2026-02-06 12:17:58 INFO  PepperfryTestNG:171 - ****Validating store address list.****
+2026-02-06 12:18:02 INFO  PepperfryTestNG:193 - Address not from searched location: Ground Floor, Westend Pearl Building, Next to Google Building, Hitech City Road,Kothaguda, Hyderabd, Telangana 500084
+2026-02-06 12:18:07 INFO  PepperfryTestNG:162 - ****Store search results screenshot captured.****
+2026-02-06 12:18:11 INFO  PepperfryTestNG:166 - ****Store details saved to Excel.****
+2026-02-06 12:18:12 INFO  PepperfryTestNG:171 - ****Validating store address list.****
+2026-02-06 12:18:15 INFO  PepperfryTestNG:193 - Address not from searched location: Ground Floor, Westend Pearl Building,Next to Google Building, Hitech City Road,Kothaguda,Hyderabd, Telangana 500084
+2026-02-06 12:18:24 INFO  PepperfryTestNG:209 - ****Driver closed successfully.****
+2026-02-06 12:18:27 INFO  PepperfryTestNG:209 - ****Driver closed successfully.****
+2026-02-06 12:20:26 INFO  PepperfryTestNG:55 - 
+
+
+****Driver setup successful, landing page screenshot captured.****
+2026-02-06 12:20:26 INFO  PepperfryTestNG:55 - 
+
+
+****Driver setup successful, landing page screenshot captured.****
+2026-02-06 12:20:26 INFO  PepperfryTestNG:61 - ****Starting End-to-End Flow Test****
+2026-02-06 12:20:26 INFO  PepperfryTestNG:61 - ****Starting End-to-End Flow Test****
+2026-02-06 12:20:46 INFO  PepperfryTestNG:66 - ****Page title validated successfully: Buy Furniture & Home Decor Online – Up to 70% Off at Best Prices in India | Pepperfry****
+2026-02-06 12:20:46 INFO  PepperfryTestNG:66 - ****Page title validated successfully: Buy Furniture & Home Decor Online – Up to 70% Off at Best Prices in India | Pepperfry****
+2026-02-06 12:20:50 INFO  PepperfryTestNG:70 - ****Product search completed.****
+2026-02-06 12:20:50 INFO  PepperfryTestNG:70 - ****Product search completed.****
+2026-02-06 12:21:11 INFO  PepperfryTestNG:76 - ****Captured product prices: [4499, 4690, 4899, 5499, 5849, 5999, 5499, 5199, 4299, 4499, 4999, 4499, 4999, 4999, 4419, 4999, 4809, 5999, 4099, 4294, 5999, 4290, 4938, 4199, 4999, 5690, 5690, 4299, 4938, 4499, 4294, 5650, 5599, 4999, 5849]****
+2026-02-06 12:21:11 INFO  PepperfryTestNG:76 - ****Captured product prices: [4499, 4499, 4690, 5999, 4499, 4899, 4999, 5999, 5199, 5499, 5499, 4999, 4299, 4938, 5690, 4294, 4938, 4809, 4294, 5690, 5650, 4999, 4999, 5999, 4290, 5849, 4299, 4999, 4199, 4419, 4999, 4099, 5849, 4499, 5599]****
+2026-02-06 12:21:12 INFO  PepperfryTestNG:80 - ****Navigated to product details page.****
+2026-02-06 12:21:13 INFO  PepperfryTestNG:80 - ****Navigated to product details page.****
+2026-02-06 12:21:23 INFO  PepperfryTestNG:86 - ****Product added to cart and switched back to main window.****
+2026-02-06 12:21:24 INFO  PepperfryTestNG:86 - ****Product added to cart and switched back to main window.****
+2026-02-06 12:21:31 INFO  PepperfryTestNG:99 - ****Gift card form filled and submitted.****
+2026-02-06 12:21:31 INFO  PepperfryTestNG:99 - ****Gift card form filled and submitted.****
+2026-02-06 12:21:35 INFO  PepperfryTestNG:102 - ****Cart validated successfully.****
+2026-02-06 12:21:36 INFO  PepperfryTestNG:102 - ****Cart validated successfully.****
+2026-02-06 12:21:37 INFO  PepperfryTestNG:107 - ****Validating product prices list.****
+2026-02-06 12:21:37 INFO  PepperfryTestNG:121 - ****Product prices validated successfully: [4499, 4690, 4899, 5499, 5849, 5999, 5499, 5199, 4299, 4499, 4999, 4499, 4999, 4999, 4419, 4999, 4809, 5999, 4099, 4294, 5999, 4290, 4938, 4199, 4999, 5690, 5690, 4299, 4938, 4499, 4294, 5650, 5599, 4999, 5849]****
+2026-02-06 12:21:37 INFO  PepperfryTestNG:107 - ****Validating product prices list.****
+2026-02-06 12:21:37 INFO  PepperfryTestNG:121 - ****Product prices validated successfully: [4499, 4499, 4690, 5999, 4499, 4899, 4999, 5999, 5199, 5499, 5499, 4999, 4299, 4938, 5690, 4294, 4938, 4809, 4294, 5690, 5650, 4999, 4999, 5999, 4290, 5849, 4299, 4999, 4199, 4419, 4999, 4099, 5849, 4499, 5599]****
+2026-02-06 12:21:37 INFO  PepperfryTestNG:126 - ****Validating cart total price list.****
+2026-02-06 12:21:37 INFO  PepperfryTestNG:126 - ****Validating cart total price list.****
+2026-02-06 12:21:39 INFO  PepperfryTestNG:130 - ****Cart Item Prices + YouPay: [4499.0, 1000.0, 5499.0]****
+2026-02-06 12:21:39 INFO  PepperfryTestNG:138 - ****Cart total validated successfully.****
+2026-02-06 12:21:39 INFO  PepperfryTestNG:130 - ****Cart Item Prices + YouPay: [1000.0, 4690.0, 5690.0]****
+2026-02-06 12:21:39 INFO  PepperfryTestNG:138 - ****Cart total validated successfully.****
+2026-02-06 12:21:46 INFO  PepperfryTestNG:144 - ****Navigating to Contact Us page.****
+2026-02-06 12:21:47 INFO  PepperfryTestNG:144 - ****Navigating to Contact Us page.****
+2026-02-06 12:21:51 INFO  PepperfryTestNG:148 - ****Contact Us page screenshot captured.****
+2026-02-06 12:21:52 INFO  PepperfryTestNG:148 - ****Contact Us page screenshot captured.****
+2026-02-06 12:21:53 INFO  PepperfryTestNG:154 - ****Footer details printed successfully.****
+2026-02-06 12:21:54 INFO  PepperfryTestNG:154 - ****Footer details printed successfully.****
+2026-02-06 12:21:56 INFO  PepperfryTestNG:158 - ****Navigated to Find Store page.****
+2026-02-06 12:21:56 INFO  PepperfryTestNG:158 - ****Navigated to Find Store page.****
+2026-02-06 12:22:10 INFO  PepperfryTestNG:162 - ****Store search results screenshot captured.****
+2026-02-06 12:22:24 INFO  PepperfryTestNG:162 - ****Store search results screenshot captured.****
+2026-02-06 12:22:25 INFO  PepperfryTestNG:166 - ****Store details saved to Excel.****
+2026-02-06 12:22:26 INFO  PepperfryTestNG:171 - ****Validating store address list.****
+2026-02-06 12:22:30 INFO  PepperfryTestNG:200 - ****All store addresses contain one of 'bengaluru,bangalore'****
+2026-02-06 12:22:31 INFO  PepperfryTestNG:166 - ****Store details saved to Excel.****
+2026-02-06 12:22:32 INFO  PepperfryTestNG:171 - ****Validating store address list.****
+2026-02-06 12:22:35 INFO  PepperfryTestNG:200 - ****All store addresses contain one of 'bengaluru,bangalore'****
+2026-02-06 12:22:41 INFO  PepperfryTestNG:209 - ****Driver closed successfully.****
+2026-02-06 12:22:45 INFO  PepperfryTestNG:209 - ****Driver closed successfully.****
+2026-02-06 16:16:39 INFO  PepperfryTestNG:55 - 
+
+
+****Driver setup successful, landing page screenshot captured.****
+2026-02-06 16:16:39 INFO  PepperfryTestNG:61 - ****Starting End-to-End Flow Test****
+2026-02-06 16:16:41 INFO  PepperfryTestNG:55 - 
+
+
+****Driver setup successful, landing page screenshot captured.****
+2026-02-06 16:16:41 INFO  PepperfryTestNG:61 - ****Starting End-to-End Flow Test****
